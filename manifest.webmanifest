@@ -1,1 +1,23 @@
-{"name":"Sinh lý Y khoa CK1","short_name":"Sinh lý CK1","start_url":"./","display":"standalone","background_color":"#f3f8f8","theme_color":"#0c6967","lang":"vi","icons":[{"src":"icon.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
+{
+  "name": "Sinh Lý Chill 2027",
+  "short_name": "Sinh Lý Chill",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3f8f8",
+  "theme_color": "#0c6967",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
